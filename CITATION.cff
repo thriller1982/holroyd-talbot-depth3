@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use the proof or formalization, please cite this work."
+title: "The Holroyd–Talbot conjecture for depth-three uniform spiders"
+type: software
+authors:
+  - family-names: "thriller1982"
+    orcid: "https://orcid.org/0009-0005-9968-512X"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - Holroyd–Talbot conjecture
+  - Erdős–Ko–Rado theorem
+  - intersecting families
+  - spider trees
+  - Lean 4
+abstract: "A self-contained proof and a Lean 4.14 formalization of the Holroyd–Talbot bound for spiders whose arms all have length three. Code is MIT and the papers and documentation are CC BY 4.0."

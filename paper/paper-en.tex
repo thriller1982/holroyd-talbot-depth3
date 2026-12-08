@@ -1,0 +1,227 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,amsthm,hyperref}
+\setmainfont{Latin Modern Roman}
+\hypersetup{hidelinks,pdfauthor={thriller1982},pdftitle={The Holroyd--Talbot conjecture for depth-three uniform spiders}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{The Holroyd--Talbot conjecture\\ for depth-three uniform spiders}
+\author{thriller1982\\ \small\href{https://orcid.org/0009-0005-9968-512X}{ORCID 0009-0005-9968-512X}}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Let \(T_m\) be the tree formed by identifying one endpoint of each of \(m\)
+paths of length three. For every \(1\le r\le\lfloor(m+1)/2\rfloor\), we show
+that a leaf star is a largest intersecting family of independent \(r\)-sets
+of \(T_m\). Two compressions ensure that intersections survive after deleting
+the centre and the middle vertices of all arms. The resulting endpoint
+families admit a layerwise count using two cyclic templates on pairs.
+\end{abstract}
+
+\section{The theorem and its scope}
+
+Write the arms of \(T_m\) as \(o-a_i-b_i-\ell_i\), with common centre \(o\).
+Let \(\mathcal I_r(T_m)\) denote its independent \(r\)-sets, and let
+\(\mathcal I_r(T_m;v)\) denote those containing \(v\).
+
+\begin{theorem}
+For \(m\ge 1\) and \(1\le r\le\lfloor(m+1)/2\rfloor\), every intersecting
+\(\mathcal F\subseteq\mathcal I_r(T_m)\) satisfies
+\[
+|\mathcal F|\le |\mathcal I_r(T_m;\ell_1)|.
+\]
+\end{theorem}
+
+Every maximal independent set meets each arm, since otherwise the leaf of
+an empty arm could be added. If such a set had size \(m\), it would omit
+\(o\) and take exactly one vertex per arm. To prevent the addition of \(o\)
+it would have to contain some \(a_i\), allowing the addition of \(\ell_i\)
+on that arm. The set \(\{o,b_1,\ldots,b_m\}\) is maximal independent.
+Thus the smallest size of a maximal independent set is \(m+1\), and the
+stated range is exactly the non-strict range of the Holroyd--Talbot
+conjecture \cite{ht}.
+
+Hurlbert and Kamat located the largest stars in spiders \cite{hk}.
+Frankl and Hurlbert proved the EKR bound for spiders of order \(n\) up
+to \(r\le\sqrt{n\log 2}-(\log 2)/2\) \cite[Theorem~7]{fh}. Earlier
+proofs for depth-two claws and disjoint unions of three-vertex paths
+address related graph classes \cite{fjt,fhk,gmm}.
+The paired-endpoint result used below follows from a stronger theorem
+of Nagy \cite{nagy}, building on Fuentes and Kamat \cite{fk}. We include a
+direct argument in the range needed here. The proof compares sizes
+and leaves the classification of equality cases open.
+
+\section{Compressing the centre and the middle vertices}
+
+The case \(r=1\) is immediate. Suppose \(r\ge2\) and \(m\ge2r-1\).
+For fixed \(i\), replace each set \(A\) containing \(b_i\) by
+\(A-b_i+\ell_i\) if its image is absent from the family.
+Here \(A-u+v=(A\setminus\{u\})\cup\{v\}\).
+The images are distinct by the inverse replacement. They are independent
+because \(\ell_i\) has only the neighbour \(b_i\).
+They retain the rank and cannot coincide with retained members.
+Two moved sets share \(\ell_i\). If a moved image is disjoint from a
+retained member \(B\), the original \(A\) and \(B\) met only at \(b_i\),
+and \(B\) omits \(\ell_i\). Retention implies \(B-b_i+\ell_i\) was already
+in the family, contradicting its disjointness from \(A\). Two retained
+members preserve their intersection.
+
+When all such operations are stable, the family is closed under
+\(b_i\mapsto\ell_i\) wherever \(b_i\) occurs. Under this closure, fix \(j\)
+and consider \(A\) containing \(o\) and omitting \(\ell_j\). Define
+\(\phi_j(A)\) by replacing \(o\) with \(\ell_j\) and, when \(b_j\in A\),
+also replacing \(b_j\) with \(a_j\). The arm changes from empty to
+\(\{\ell_j\}\), or from \(\{b_j\}\) to \(\{a_j,\ell_j\}\). These cases
+are reversible from the image. All other arms are unchanged, so the
+image is independent and has the same rank. Move \(A\) precisely when
+its image is absent, applying the rule simultaneously. The same size is
+preserved, and any two moved images share \(\ell_j\).
+
+Let \(A\) move and \(B\) be retained. If \(o\notin B\), the old
+intersection gives an intersection with \(\phi_j(A)\) unless it was
+exactly \(\{b_j\}\). In that event the original family contains
+\(B-b_j+\ell_j\), which is disjoint from \(A\).
+If \(B\) contains both \(o\) and \(\ell_j\), the new intersection contains
+\(\ell_j\). For the remaining case \(B\) contains \(o\) and omits
+\(\ell_j\). Retention ensures \(\phi_j(B)\) was in the original family.
+The intersection of \(A\) with \(\phi_j(B)\) avoids \(o\) and the entire
+\(j\)th arm, since \(A\) can only use \(b_j\) on that arm and
+\(\phi_j(B)\) omits \(b_j\). Hence it survives between \(\phi_j(A)\)
+and \(B\). The operation preserves intersection in every case.
+
+Whenever a middle-vertex operation makes a change, apply one of them.
+Otherwise apply a centre operation that changes the family, if possible.
+Each moved member gains one leaf. The total number of leaf incidences is
+bounded by \(r|\mathcal F|\), so both types of operation eventually become
+stable. Let \(\mathcal G\) be the resulting family.
+
+For \(A\in\mathcal G\), put \(E(A)=A\cap\{a_i,\ell_i:1\le i\le m\}\).
+Suppose \(E(A)\cap E(B)=\varnothing\) for \(A,B\in\mathcal G\), allowing
+\(A=B\). Replace in \(A\) every common \(b_i\) by \(\ell_i\), one at a
+time. Closure gives a member \(A'\), and every new \(\ell_i\) avoids
+\(B\) because \(b_i\in B\). The only possible common point is now \(o\).
+If both contain \(o\), each uses \(r-1\) arms, so \(2(r-1)<m\) gives
+an arm \(j\) empty in both. Centre stability yields
+\(A'-o+\ell_j\in\mathcal G\), disjoint from \(B\). In either case
+two positive-rank members are disjoint, a contradiction.
+Thus the endpoint projections intersect pairwise and are all nonempty.
+
+\section{Counting sets on paired endpoints}
+
+On a circle of \(n\) positions, a pairwise intersecting selection of
+intervals of length \(h\) has size at most \(h\) if \(1\le h\) and
+\(2h\le n\). To see this, fix a selected interval with start \(0\).
+The only possible starts are \(-h+1,\ldots,h-1\) modulo \(n\).
+For \(1\le i\le h-1\), the intervals starting at \(i-h\) and \(i\)
+are disjoint. At most one may be selected from each such pair.
+Putting \(n\) elements in uniformly random order and counting the
+expected number of selected intervals gives the ordinary EKR ratio
+\(h/n\) for intersecting \(h\)-sets.
+
+\begin{lemma}
+Let \(\Omega_{d,s}\) consist of all sets on \(m\) disjoint pairs that take
+both points in exactly \(d\) pairs and one point in exactly \(s\) pairs.
+If \(k=2d+s\ge1\) and \(m\ge2k-1\), then any intersecting
+\(\mathcal H\subseteq\Omega_{d,s}\) has size at most
+\(k|\Omega_{d,s}|/(2m)\).
+\end{lemma}
+
+\begin{proof}
+Label the points of each pair positive and negative. We will use \(2m\)
+indexed templates. For \(d=0\), place the positive endpoints cyclically,
+followed by the negative endpoints in the same pair order. Each pair is
+antipodal. Every length-\(k\) interval takes only single points from
+different pairs since \(k\le m\). At most \(k\) of the \(2m\) intervals
+can belong to an intersecting family by the preceding circle bound.
+
+For \(d\ge1\), put \(t=d+s=k-d\), so \(m\ge2t+1\).
+Arrange the pairs cyclically modulo \(m\). Starting at \(i\),
+the template \(P_i\) takes \(d\) entire pairs followed by \(s\)
+positive single points. The template \(M_i\) takes \(s\) negative single
+points followed by \(d\) entire pairs. A selected collection drawn
+from one template type uses pairwise intersecting support intervals of
+length \(t\), so has size at most \(t\). If both types are present,
+write \(X\) for the starts of the selected \(P_i\) and \(Y\) for the
+starts of the selected \(M_j\). Cross-type intersection requires an
+entire pair of one template to meet the support of the other.
+Using \(i\) as the origin and \(u=j-i\), the two possible overlaps are
+\[
+[0,d-1]\cap[u,u+t-1]\ne\varnothing,\qquad
+[0,t-1]\cap[u+s,u+t-1]\ne\varnothing
+\]
+on the circle. Both conditions give the same possible differences
+\([-t+1,d-1]\) modulo \(m\), a cyclic interval of length \(k-1\).
+Its complementary interval \(J\) has \(m-k+1\) positions, and
+\(Y\cap(X+J)=\varnothing\).
+For any nonempty \(X\), adding a cyclic interval of length \(q\)
+gives at least \(\min(m,|X|+q-1)\) positions. Indeed, translate the
+interval to start at zero and repeatedly take the union with its shift
+by one. Every nonempty proper subset grows by at least one, since the
+shift by one is transitive. As \(Y\) is nonempty, we conclude
+\(|X|+|Y|\le k\). If \(s=0\), equal templates still have two separate
+indices, and the same bounds apply to these indices.
+
+Now permute the pairs and independently flip their signs. For each
+fixed template index the image is uniform over \(\Omega_{d,s}\), by
+transitivity. The number of indexed templates whose images are in
+\(\mathcal H\) is at most \(k\) for any choice of permutation and
+flips. Equivalently, double counting the pairs of a choice and an
+index whose image is in \(\mathcal H\) gives
+\(2m|\mathcal H|\le k|\Omega_{d,s}|\).
+\end{proof}
+
+\section{Counting the completions}
+
+For members of \(\mathcal G\) omitting \(o\), group the projections by
+\((d,s)\), where each pair is \(\{a_i,\ell_i\}\). A projection of
+size \(k=2d+s\) occupies \(d+s\) arms and has exactly
+\(\binom{m-d-s}{r-k}\) completions, obtained by selecting middle
+vertices of unoccupied arms. The lemma applies because
+\(1\le k\le r\) and \(2r-1\le m\).
+By symmetry every endpoint appears in the same number of
+\(\Omega_{d,s}\), so exactly \(k|\Omega_{d,s}|/(2m)\) of the
+projections contain \(\ell_1\).
+Multiplying by the completion count bounds this layer by the
+corresponding layer of the full leaf star.
+
+For members containing \(o\), every projected point is a leaf.
+At projection size \(1\le k\le r-1\) we have \(2k\le m\).
+The ordinary EKR ratio bounds the number of these projections by
+\(\binom{m-1}{k-1}\), which counts all size-\(k\) leaf projections
+containing \(\ell_1\). Each has
+\(\binom{m-k}{r-1-k}\) completions, choosing the remaining middle vertices
+outside those \(k\) arms. This again bounds the layer by its leaf-star
+counterpart. Empty projections contribute on neither side.
+
+Summing the layers gives
+\(|\mathcal F|=|\mathcal G|\le|\mathcal I_r(T_m;\ell_1)|\).
+The estimates include the maximal permitted ranks \(m=2r-1\) for
+odd \(m\) and \(m=2r\) for even \(m\). The leaf star is itself
+intersecting, so the upper bound is attained.
+
+\begin{thebibliography}{9}
+\bibitem{ht} F. Holroyd and J. Talbot. Graphs with the Erdős--Ko--Rado property.
+\emph{Discrete Math.} 293 (2005), 165--176.
+\href{https://arxiv.org/abs/math/0307073}{arXiv:math/0307073}.
+\bibitem{hk} G. Hurlbert and V. Kamat. On intersecting families of
+independent sets in trees. \emph{Discrete Appl. Math.} (2022).
+\href{https://arxiv.org/abs/1610.08153}{arXiv:1610.08153}.
+\bibitem{fh} P. Frankl and G. Hurlbert. On the Holroyd--Talbot conjecture
+for sparse graphs. \emph{Discrete Math.} 347 (2024), 113742.
+\href{https://arxiv.org/abs/2207.01661}{arXiv:2207.01661}.
+\bibitem{fjt} C. Feghali, M. Johnson, and D. Thomas. Erdős--Ko--Rado
+theorems for a family of trees. \emph{Discrete Appl. Math.} 236 (2018), 464--471.
+\href{https://arxiv.org/abs/1506.07741}{arXiv:1506.07741}.
+\bibitem{fhk} C. Feghali, G. Hurlbert, and V. Kamat. An Erdős--Ko--Rado
+theorem for unions of length 2 paths. \emph{Discrete Math.} 343 (2020), 112121.
+\href{https://arxiv.org/abs/1910.08849}{arXiv:1910.08849}.
+\bibitem{gmm} K. Gunderson, K. Meagher, J. Morris, and V. R. T. Pantangi.
+Hilton--Milner theorem for the \(r\)-independent sets in a union of cliques.
+\href{https://arxiv.org/abs/2511.18785}{arXiv:2511.18785}.
+\bibitem{nagy} D. T. Nagy. An Erdős--Ko--Rado type theorem for subgraphs of
+perfect matchings. \href{https://arxiv.org/abs/2407.17455}{arXiv:2407.17455}.
+\bibitem{fk} M. Fuentes and V. Kamat. On intersecting families of subgraphs
+of perfect matchings. \href{https://arxiv.org/abs/2407.12289}{arXiv:2407.12289}.
+\end{thebibliography}
+\end{document}
