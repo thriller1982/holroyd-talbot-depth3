@@ -43,3 +43,9 @@
 脚本禁用 TeX 套件自动安装和 shell 执行，输出在 `paper` 下随机命名的空构建目录。验证结果见 [BUILD-RESULTS.md](BUILD-RESULTS.md) 和 [REVIEW.md](REVIEW.md)。[SHA256SUMS.txt](SHA256SUMS.txt) 记录交付包内各文件的 SHA-256，清单自身除外。
 
 Lean 和 PowerShell 源代码按 [MIT](LICENSE) 发布，论文与文档按 [CC BY 4.0](LICENSE-DOCS.md) 发布。
+
+## 引用与归档
+
+thriller1982 (2026). *The Holroyd–Talbot conjecture for depth-three uniform spiders* (v1.0.0). Zenodo. [DOI 10.5281/zenodo.24973987](https://doi.org/10.5281/zenodo.24973987)。
+
+[GitHub v1.0.0 Release](https://github.com/thriller1982/holroyd-talbot-depth3/releases/tag/v1.0.0) 与 Zenodo 收录同一份 ZIP，SHA-256 为 `a2c67ddae21502a092903d0f5ba50c59ddb0623ddcf9d630b7a12f818633fc4d`。当前分支的校验清单包含 DOI 回填后的文档；正式标签和归档包保持原样。

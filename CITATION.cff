@@ -15,3 +15,8 @@ keywords:
   - spider trees
   - Lean 4
 abstract: "A self-contained proof and a Lean 4.14 formalization of the Holroyd–Talbot bound for spiders whose arms all have length three. Code is MIT and the papers and documentation are CC BY 4.0."
+version: 1.0.0
+date-released: '2026-12-08'
+doi: '10.5281/zenodo.24973987'
+url: 'https://doi.org/10.5281/zenodo.24973987'
+repository-code: 'https://github.com/thriller1982/holroyd-talbot-depth3'
